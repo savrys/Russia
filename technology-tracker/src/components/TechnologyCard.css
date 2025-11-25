@@ -1,0 +1,166 @@
+.technology-card {
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 12px 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.technology-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.card-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 18px;
+  line-height: 1.4;
+  flex: 1;
+}
+
+.tech-category {
+  background-color: #667eea;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-left: 8px;
+}
+
+.description {
+  color: #666;
+  margin: 8px 0 16px 0;
+  line-height: 1.4;
+  flex-grow: 1;
+}
+
+.status-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.status-indicator {
+  padding: 6px 12px;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.status-icon {
+  font-size: 20px;
+}
+
+.notes-preview {
+  margin-top: 12px;
+  padding: 8px;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.notes-preview:hover {
+  background-color: #e9ecef;
+}
+
+.has-notes {
+  color: #28a745;
+  font-weight: 500;
+}
+
+.no-notes {
+  color: #6c757d;
+}
+
+/* Статусы */
+.status-not-started {
+  border-left: 4px solid #ff6b6b;
+}
+
+.status-not-started .status-indicator {
+  background-color: #ffebee;
+  color: #d32f2f;
+}
+
+.status-in-progress {
+  border-left: 4px solid #4ecdc4;
+}
+
+.status-in-progress .status-indicator {
+  background-color: #e0f2f1;
+  color: #00796b;
+}
+
+.status-completed {
+  border-left: 4px solid #45b7d1;
+}
+
+.status-completed .status-indicator {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}
+
+/* Стили для модального окна заметок */
+.notes-modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.notes-textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: inherit;
+  resize: vertical;
+  min-height: 120px;
+}
+
+.notes-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.save-notes-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.save-notes-btn:hover {
+  background-color: #218838;
+}
+
+.notes-counter {
+  color: #6c757d;
+  font-size: 14px;
+}
+
+.notes-info {
+  text-align: center;
+  color: #6c757d;
+}

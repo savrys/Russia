@@ -1,0 +1,47 @@
+.statistics {
+  background-color: white;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  margin: 20px 0;
+}
+
+.statistics h3 {
+  margin: 0 0 16px 0;
+  color: #333;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.stat-card {
+  background-color: #f8f9fa;
+  padding: 12px;
+  border-radius: 6px;
+  text-align: center;
+  border-left: 4px solid #667eea;
+}
+
+.stat-value {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+}
+
+.most-common {
+  text-align: center;
+  padding: 8px;
+  background-color: #e3f2fd;
+  border-radius: 4px;
+  color: #1565c0;
+}
